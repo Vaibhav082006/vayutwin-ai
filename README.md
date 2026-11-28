@@ -1,4 +1,5 @@
 # VayuTwin AI — Urban Air & Lung Digital Twin
+🔗 **Live Demo:** [https://vayutwin-ai.vercel.app](https://vayutwin-ai.vercel.app)
 
 A modern, mobile-first React + Vite + Tailwind CSS application engineered with a sleek dark forest-green (`#071A12`), deep emerald (`#0F2E20`), and glassmorphic UI.
 
